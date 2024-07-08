@@ -1,4 +1,4 @@
-# **Babyron Stage 34 真夏の夜の淫夢**
+# **Babyron Stage 34 真夏の夜の淫夢 the IMP**
 ## 収録内容
 - 第1章　「極道脅迫！運動部員の逆襲」
   - 
